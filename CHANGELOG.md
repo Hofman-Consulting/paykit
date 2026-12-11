@@ -25,6 +25,9 @@ release forces a breaking release here, and such releases are called out under
 
 ### Security
 
+- Require `serde_json >= 1.0.157` (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
+  RUSTSEC-2026-0659); this affects the `mollie` feature.
+
 ## [0.1.0] - 2026-08-14
 
 Initial release.
