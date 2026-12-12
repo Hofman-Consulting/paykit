@@ -67,7 +67,7 @@ jobs:
           # release-plz needs full history.
           fetch-depth: 0
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master @ 2c7215f
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master @ 2c7215f
         with:
           toolchain: ${{ env.PINNED_TOOLCHAIN }}
       # No Swatinem/rust-cache here, deliberately. It would restore `~/.cargo`
@@ -118,7 +118,7 @@ jobs:
           # release-plz needs full history.
           fetch-depth: 0
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master @ 2c7215f
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master @ 2c7215f
         with:
           toolchain: ${{ env.PINNED_TOOLCHAIN }}
       # Caching is fine here: this job never publishes and holds no registry
