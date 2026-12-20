@@ -25,6 +25,10 @@ release forces a breaking release here, and such releases are called out under
 
 ### Security
 
+## [0.1.1] - 2026-12-20
+
+### Security
+
 - Require `serde_json >= 1.0.157` (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
   RUSTSEC-2026-0659); this affects the `mollie` feature.
 
@@ -118,5 +122,6 @@ Initial release.
   order, and that an unrecognised `PaymentStatus` must be treated as "defer", never as a
   failure or cancel path.
 
-[Unreleased]: https://github.com/Hofman-Consulting/paykit/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Hofman-Consulting/paykit/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/Hofman-Consulting/paykit/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/Hofman-Consulting/paykit/releases/tag/v0.1.0
